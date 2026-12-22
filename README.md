@@ -13,7 +13,7 @@ Atuo há mais de 9 anos em operações, gestão de equipes, **Workforce Manageme
 ### 🚀 O que estou construindo
 
 - **[Avlis Tech (`avlistech.com.br`)](https://avlistech.com.br):** Co-fundador. Desenvolvimento de sistemas web sob demanda, dashboards gerenciais e automações com IA — onde também está disponível o **AWF (WFM Monitor)**.
-- **AWF / WFM Monitor (`painel-next`):** Plataforma full-stack para monitoramento em tempo real de Call Centers, dimensionamento automático (**Erlang C**), gestão de pausas (**NR-17**), RBAC e assistente de IA integrado (**Gemini API**).
+- **AWF:** Plataforma full-stack para monitoramento em tempo real e assistente de IA integrado (**Gemini API**).
 - **Automações Operacionais:** Scripts em **Python**, **Power Automate**, **n8n** e integrações via **APIs REST / Webhooks**.
 
 ---
