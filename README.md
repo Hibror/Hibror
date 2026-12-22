@@ -12,8 +12,8 @@ Atuo há mais de 9 anos em operações, gestão de equipes, **Workforce Manageme
 
 ### 🚀 O que estou construindo
 
-- **[WFM Monitor (`painel-next`)](https://github.com/Hibror):** Plataforma full-stack para monitoramento em tempo real de Call Centers, dimensionamento automático (**Erlang C**), gestão de pausas (**NR-17**), RBAC e assistente de IA integrado (**Gemini API**).
-- **Avlis Tech:** Projetos sob demanda de desenvolvimento web, dashboards gerenciais e automações com IA.
+- **[Avlis Tech (`avlistech.com.br`)](https://avlistech.com.br):** Co-fundador. Desenvolvimento de sistemas web sob demanda, dashboards gerenciais e automações com IA — onde também está disponível o **AWF (WFM Monitor)**.
+- **AWF / WFM Monitor (`painel-next`):** Plataforma full-stack para monitoramento em tempo real de Call Centers, dimensionamento automático (**Erlang C**), gestão de pausas (**NR-17**), RBAC e assistente de IA integrado (**Gemini API**).
 - **Automações Operacionais:** Scripts em **Python**, **Power Automate**, **n8n** e integrações via **APIs REST / Webhooks**.
 
 ---
@@ -36,16 +36,8 @@ Atuo há mais de 9 anos em operações, gestão de equipes, **Workforce Manageme
 
 ---
 
-### 📊 Estatísticas do GitHub
-
-<div align="center">
-  <img height="160em" src="https://github-readme-stats.vercel.app/api?username=Hibror&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" />
-  <img height="160em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hibror&layout=compact&theme=tokyonight&hide_border=true" />
-</div>
-
----
-
 ### 📫 Como me encontrar
 
+[![Avlis Tech](https://img.shields.io/badge/Avlis_Tech-0E97AC?style=for-the-badge&logo=google-chrome&logoColor=white)](https://avlistech.com.br)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jefferson-lima-6a4b87278)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jefferson-lima13@hotmail.com)
