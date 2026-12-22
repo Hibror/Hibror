@@ -1,20 +1,20 @@
 # Olá, eu sou o Jefferson Lima! 👋
 
-### **Analista de Tráfego (WFM) | Business Intelligence | Desenvolvedor Full-Stack**
+### **Workforce Management (WFM) | Business Intelligence | Desenvolvedor Full-Stack**
 
-Atuo há mais de 9 anos em operações, gestão de equipes, **Workforce Management (WFM)** e inteligência de dados (**BI/M.I.S.**), conectando visão de negócio ao desenvolvimento de software. Meu foco é transformar processos manuais em **sistemas web, APIs e automações** que geram eficiência operacional e apoiam a tomada de decisão.
+Profissional com mais de 9 anos de experiência em operações, gestão de equipes, **Workforce Management (WFM)** e inteligência de dados (**BI/M.I.S.**). Conecto visão de negócio, análise de dados e desenvolvimento de software para transformar processos manuais em **sistemas web, APIs e automações** que geram eficiência operacional e apoiam decisões estratégicas.
 
-- 🏆 **Destaque:** Redução de glosas contratuais a **zero** através de análises preditivas e gestão de KPIs.
+- 🏆 **Resultado:** Redução de glosas contratuais a **zero**, por meio de análises preditivas e gestão de KPIs.
 - 📜 **Certificação:** ISO/IEC 20000 Foundation – EXIN (2026).
 - 🎓 **Formação:** Análise e Desenvolvimento de Sistemas (Estácio) | Técnico em Informática (IESB).
 
 ---
 
-### 🚀 O que estou construindo
+### 🚀 Projetos e iniciativas
 
-- **[Avlis Tech (`avlistech.com.br`)](https://avlistech.com.br):** Co-fundador. Desenvolvimento de sistemas web sob demanda, dashboards gerenciais e automações com IA — onde também está disponível o **AWF (WFM Monitor)**.
-- **AWF:** Plataforma full-stack para monitoramento em tempo real e assistente de IA integrado (**Gemini API**).
-- **Automações Operacionais:** Scripts em **Python**, **Power Automate**, **n8n** e integrações via **APIs REST / Webhooks**.
+- **[Avlis Tech](https://avlistech.com.br):** Co-fundador. Desenvolvimento de soluções tecnológicas, sistemas web, dashboards gerenciais e automações inteligentes para empresas.
+- **AWF (Avlis Workforce):** Plataforma de Workforce Management desenvolvida para monitoramento operacional, gestão de indicadores e apoio à tomada de decisão, com integração de inteligência artificial via Gemini API.
+- **Automação e Integrações:** Desenvolvimento de scripts em Python, fluxos com n8n e Power Automate, APIs REST e Webhooks para otimização de processos.
 
 ---
 
@@ -29,14 +29,17 @@ Atuo há mais de 9 anos em operações, gestão de equipes, **Workforce Manageme
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat&logo=powerbi&logoColor=black)
 
-- **Front-end:** React.js, Next.js, TypeScript, JavaScript (ES6+), Tailwind CSS, HTML5, CSS3.
-- **Back-end & Dados:** Python (Flask), Node.js, APIs REST, Webhooks, PostgreSQL, SQL.
-- **BI & Gestão:** Power BI (DAX, Power Query/M), Microsoft Fabric, Excel Avançado, WFM (Erlang C).
-- **Automação & Cloud:** n8n, Power Automate, Git/GitHub, Vercel, Cloudflare, Google Apps Script.
+**Front-end:** React.js, Next.js, TypeScript, JavaScript (ES6+), Tailwind CSS, HTML5 e CSS3.
+
+**Back-end & Dados:** Python (Flask), Node.js, APIs REST, Webhooks, PostgreSQL e SQL.
+
+**BI & Gestão:** Power BI, DAX, Power Query (M), Microsoft Fabric, Excel Avançado, WFM e Dimensionamento (Erlang C).
+
+**Automação & Cloud:** n8n, Power Automate, Git, GitHub, Vercel, Cloudflare e Google Apps Script.
 
 ---
 
-### 📫 Como me encontrar
+### 📫 Vamos conectar?
 
 [![Avlis Tech](https://img.shields.io/badge/Avlis_Tech-0E97AC?style=for-the-badge&logo=google-chrome&logoColor=white)](https://avlistech.com.br)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jefferson-lima-6a4b87278)
